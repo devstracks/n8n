@@ -284,3 +284,14 @@ Ahmad, tell me what you want to use n8n for, I’ll guide you next:
 * 🔔 Monitoring & alerts?
 
 I can also give you **ready-made workflow designs** for your POS / reporting pipelines.
+
+
+
+
+cd ~/n8n
+docker compose down
+sudo rm -rf n8n_data
+mkdir -p n8n_data
+sudo chown -R 1000:1000 n8n_data
+docker compose up -d
+docker compose logs -f n8n
